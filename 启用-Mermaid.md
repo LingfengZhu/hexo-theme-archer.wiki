@@ -1,12 +1,12 @@
 [Mermaid](https://github.com/mermaid-js/mermaid) 是一款基于 JavaScript 的流程图和图表工具，它使用 Markdown 定义并渲染各种图表，帮助构建软件工程或各类技术文档。
 
 为了启用 Mermaid，您需要首先在 Hexo 根目录下安装 [hexo-filter-mermaid-diagrams](https://github.com/webappdevelp/hexo-filter-mermaid-diagrams) 依赖：
-```
+```shell
 npm install hexo-filter-mermaid-diagrams --save
 ```
 
 然后在 Archer 主题目录下的 `_config.yml` 设置以启用 Mermaid：
-```
+```javaScript
 mermaid:
   enable: true
   version: 8.11.0
