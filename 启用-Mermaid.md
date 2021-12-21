@@ -6,7 +6,7 @@ npm install hexo-filter-mermaid-diagrams --save
 ```
 
 然后在 Archer 主题目录下的 `_config.yml` 设置以启用 Mermaid：
-```javaScript
+```yml
 mermaid:
   enable: true
   version: 8.11.0
