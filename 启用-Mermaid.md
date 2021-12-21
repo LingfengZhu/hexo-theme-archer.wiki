@@ -13,6 +13,19 @@ mermaid:
   theme: dark
 ```
 
+最后，您需要在 `themes/next/layout/layout.ejs` 文件中，添加 mermaid 相关内容：
+```
+    <!-- mermaid -->
+    <% if (is_post() && theme.mermaid.enable) { %>
+        <script src='https://cdn.jsdelivr.net/npm/mermaid@<%= theme.mermaid.version %>/dist/mermaid.min.js'></script>
+        <script>
+            if (window.mermaid) {
+                    mermaid.initialize({ theme: '<%= theme.mermaid.theme %>' });
+                }
+        </script>
+    <% } %>
+```
+
 测试 Mermaid 是否启用成功，您可以在任意文章中添加下面的内容（您需要取消缩进）：
 ```
     ``` mermaid
