@@ -14,7 +14,7 @@ mermaid:
 ```
 
 最后，您需要在 `themes/next/layout/layout.ejs` 文件中，添加 mermaid 相关内容：
-```
+```ejs
     <!-- mermaid -->
     <% if (is_post() && theme.mermaid.enable) { %>
         <script src='https://cdn.jsdelivr.net/npm/mermaid@<%= theme.mermaid.version %>/dist/mermaid.min.js'></script>
